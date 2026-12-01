@@ -37,6 +37,8 @@ flowchart LR
 
 ## Conheça
 
+[Estudo no portfólio de Luis Braghin](https://luisbraghin.com.br/projetos/acelera-racing/)
+
 [Site](https://aceleraracing.com) · [App Store](https://apps.apple.com/br/app/acelera-racing/id6770384289) · [Google Play](https://play.google.com/store/apps/details?id=com.aceleraracing.app)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.

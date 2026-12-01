@@ -44,6 +44,8 @@ flowchart LR
 
 ## Conheça
 
+[Estudo no portfólio de Luis Braghin](https://luisbraghin.com.br/projetos/ronron-cat-cafe/)
+
 [Site](https://www.ronroncatcafe.com) · [App Store](https://apps.apple.com/br/app/ronron-cat-caf%C3%A9/id6802532581) · [Google Play](https://play.google.com/store/apps/details?id=com.ronroncatcafe.app)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.

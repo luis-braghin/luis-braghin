@@ -38,6 +38,6 @@ flowchart LR
 
 ## Conheça
 
-[Site](https://falafit.com.br) · [App Store](https://apps.apple.com/br/app/falafit/id6760046289) · [Google Play](https://play.google.com/store/apps/details?id=br.com.falafit.app)
+[Estudo no portfólio de Luis Braghin](https://luisbraghin.com.br/projetos/falafit/) · [Site](https://falafit.com.br) · [App Store](https://apps.apple.com/br/app/falafit/id6760046289) · [Google Play](https://play.google.com/store/apps/details?id=br.com.falafit.app)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.

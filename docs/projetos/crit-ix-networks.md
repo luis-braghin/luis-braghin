@@ -45,6 +45,6 @@ flowchart LR
 
 ## Conheça
 
-[Site](https://crit-ix.com) · [Apresentação](https://luisbraghin.com.br/br?p=critical-power)
+[Site](https://crit-ix.com) · [Estudo no portfólio de Luis Braghin](https://luisbraghin.com.br/projetos/crit-ix-networks/)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.

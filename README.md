@@ -6,7 +6,7 @@ Desenvolvo plataformas completas para empresas reais, incluindo projetos contrat
 
 Atuo do frontend ao backend, incluindo bancos de dados, autenticação, APIs, pagamentos, notificações e integrações com sistemas externos. Também integro IA aos fluxos em que ela resolve uma necessidade do produto.
 
-[Portfólio](https://luisbraghin.com.br/br?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=portfolio) · [LinkedIn](https://www.linkedin.com/in/luisbraghin/)
+[Portfólio](https://luisbraghin.com.br/br?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=portfolio) · [LinkedIn](https://www.linkedin.com/in/luisbraghin/) · [Apps na App Store](https://apps.apple.com/br/developer/luis-braghin/id1879279530)
 
 ## Plataformas e produtos
 

@@ -42,6 +42,6 @@ flowchart LR
 
 ## Conheça
 
-[Apresentação pública](https://luisbraghin.com.br/br?p=travelex-portal)
+[Estudo público no portfólio de Luis Braghin](https://luisbraghin.com.br/projetos/portal-de-planejamento-travelex/)
 
 Este estudo apresenta o escopo já divulgado no portfólio. O sistema e seu código são internos; o acesso público é à apresentação do projeto.

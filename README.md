@@ -8,13 +8,13 @@ Atuo do frontend ao backend, incluindo bancos de dados, autenticação, APIs, pa
 
 [Portfólio](https://luisbraghin.com.br/br?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=portfolio) · [LinkedIn](https://www.linkedin.com/in/luisbraghin/)
 
-## Plataformas em operação
+## Plataformas e produtos
 
 | Projeto | Contexto e escopo | Estudo técnico |
 | --- | --- | --- |
 | **PortariaGo** | Aplicativo para comunicação entre portaria e moradores, avisos de entrega, confirmação de retirada e histórico de notificações. | [Arquitetura e integrações](docs/projetos/portariago.md) |
 | **Abastece Pro** | Plataforma para lojas de conveniência, com leitura de dados do ERP, indicadores operacionais, jornada de compras e recursos de IA. | [Arquitetura e integrações](docs/projetos/abastece-pro.md) |
-| **Time Saving Restaurants** | Plataforma que reúne experiência de compra, cardápio, pedidos e gestão da operação, com sites, painel e aplicativo mobile. | [Arquitetura e integrações](docs/projetos/time-saving-restaurants.md) |
+| **Time Saving Restaurants** | Canal de pedidos com cardápio digital, montagem de pizza e painel de operação. A demonstração usa a versão web de teste. | [Arquitetura e integrações](docs/projetos/time-saving-restaurants.md) |
 | **Ronron Cat Café** | **Projeto contratado pela empresa.** Plataforma que conecta site, aplicativos iOS/Android, reservas, experiências e relacionamento com os clientes à gestão diária do café. | [Arquitetura e integrações](docs/projetos/ronron-cat-cafe.md) |
 | **Acelera Racing** | Plataforma que integra loja, agendamentos, escola de pilotagem, eventos e comunidade ao site, aos aplicativos e à gestão do negócio. | [Arquitetura e integrações](docs/projetos/acelera-racing.md) |
 | **CRIT-IX Networks** | **Projeto contratado pela empresa.** Plataforma B2B que conecta site, catálogo, cotações, distribuidores, propostas e CRM à operação comercial da equipe. | [Arquitetura e integrações](docs/projetos/crit-ix-networks.md) |

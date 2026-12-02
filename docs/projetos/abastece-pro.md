@@ -1,6 +1,6 @@
 # Abastece Pro
 
-**Status:** em produção.
+**Estado do painel** · Em produção.
 **Tipo:** Plataforma operacional integrada a ERP.
 
 ## Escopo
@@ -9,7 +9,7 @@ Plataforma para lojas de conveniência, com leitura de dados do ERP, indicadores
 
 - Dashboards e apoio à decisão sobre a operação.
 - Integração com o ERP e tratamento dos dados na camada de serviços.
-- Recursos de IA associados aos fluxos do produto.
+- Assistente de IA para consultar indicadores e preparar sugestões para revisão pela equipe.
 
 ## Stack
 
@@ -36,6 +36,6 @@ flowchart LR
 
 ## Conheça
 
-[Aplicação](https://abastece-pro-br.com.br) · [Apresentação](https://luisbraghin.com.br/br?p=abastecepro)
+[Aplicação](https://abastece-pro-br.com.br) · [Case no portfólio](https://luisbraghin.com.br/projetos/abastece-pro/) · [Demonstração com dados fictícios](https://demo.abastece-pro-br.com.br/completa)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.

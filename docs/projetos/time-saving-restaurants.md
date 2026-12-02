@@ -1,11 +1,11 @@
 # Time Saving Restaurants
 
-**Status:** em produção.
+**Estágio da demonstração** · versão web em homologação. Os aplicativos iOS e Android estão em testes internos.
 **Tipo:** Ecossistema web e mobile para restaurantes.
 
 ## Escopo
 
-Plataforma que reúne experiência de compra, cardápio, pedidos e gestão da operação, com sites, painel e aplicativo mobile.
+Plataforma de pedidos que reúne cardápio digital, montagem de pizza, acompanhamento e gestão da operação. O canal de compra adota a marca e as regras de preço de cada loja. A demonstração pública usa um pedido fictício na tela de acompanhamento e o pagamento online está desativado.
 
 - Sites e experiência de compra para o cliente.
 - Painel de gestão para a operação do restaurante.
@@ -36,6 +36,6 @@ flowchart LR
 
 ## Conheça
 
-[Plataforma — requer acesso](https://restaurants.timesavingtech.com.br)
+[Case no portfólio](https://luisbraghin.com.br/projetos/time-saving-restaurants/) · [Telas da demonstração](https://www.timesavingtech.com.br/restaurants#como-funciona) · [Plataforma com acesso restrito](https://restaurants.timesavingtech.com.br)
 
 O código da aplicação permanece em repositórios privados. Este estudo apresenta o escopo técnico e os pontos de arquitetura do produto.
